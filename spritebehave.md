@@ -1,6 +1,4 @@
-# spritebehave
-
-Adjusts the sprite state
+_Adjusts the sprite state_
 
     spritebehave 0x<Map Object ID> 0x[Behaviour Type]
 

@@ -1,3 +1,5 @@
+## Usage
+
 Adjusts the sprite state
 
     spritebehave 0x<Map Object ID> 0x[Behaviour Type]

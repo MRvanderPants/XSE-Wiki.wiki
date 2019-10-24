@@ -1,13 +1,19 @@
 ## Usage
 
-Adjusts the sprite state
+To write out a movement pattern as follows:
 
-    spritebehave 0x<Map Object ID> 0x[Behaviour Type]
+    #org 0x<Group ID>
+    #raw 0x<Movement Type ID> '<Movement Type Description>
+    ...
+    #raw 0xFE 'End of Movements
 
-## Parameters
+To start executing a movement pattern use:
 
-* ```Map Object ID``` The instance ID of the object, as stated as ```No``` right under the Event-type select box
-* ```Behaviour Type``` The new behaviour, see the table below for specific values
+    applymovement 0x<Object ID> 0x<Above mentioned Group ID>
+    waitmovement 0x0
+
+
+The following movement comamnds can be provided
 
 |ID|Description|
 |---|---|

@@ -6,6 +6,6 @@ Moves a sprite to a new position
 
 ## Parameters
 
-* ```Map Object ID``` The instance ID of the object, as stated as ```No``` right under the Event-type select box
+* ```Map Object ID``` The instance ID of the object, as stated as ```Person event no``` right under the Delete-event button
 * ```X coord``` The new x-position as displayed in the bottom bar
 * ```Y coord``` The new y-position as displayed in the bottom bar

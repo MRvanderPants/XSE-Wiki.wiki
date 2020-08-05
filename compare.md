@@ -16,4 +16,4 @@ Check the result of a certain value
 
 ## Explaination
 
-In this example `checkgender` returns a boolean value. We can listen to this value using `LASTRESULT`. When we pass `LASTRESULT` as the `compare` argument we can execute certain code based on the actual value of `LASTRESULT`, much like a regular switch-statement. Depending on whether or not the value is zero or one, we move object `0x1` to a different location.
+In this example `checkgender` returns a boolean value. We can listen to this value using `LASTRESULT`. When we pass `LASTRESULT` as the `compare` argument we can execute certain code based on the actual value of `LASTRESULT`, much like a regular switch-statement. Depending on whether or not the value is zero or one, we continue executing a different script.
